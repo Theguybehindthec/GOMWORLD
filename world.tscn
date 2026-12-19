@@ -1,0 +1,222 @@
+[gd_scene format=3 uid="uid://cyyqgxxupfm3w"]
+
+[ext_resource type="PackedScene" uid="uid://occ3no3a1ltp" path="res://Stress.tscn" id="1_f3sb7"]
+[ext_resource type="Texture2D" uid="uid://b8rqbwb5arkar" path="res://addons/godot-prototype-texture/PNG/grid_1024x1024/grid_blue_1024x1024.png" id="1_pkg7o"]
+[ext_resource type="Texture2D" uid="uid://dvvgkk2snqnwo" path="res://bar.png" id="2_fj7yv"]
+[ext_resource type="Texture2D" uid="uid://dtd7nevd83ytw" path="res://spritesheet.png" id="3_aqk2v"]
+[ext_resource type="Texture2D" uid="uid://b4ykslh8blo07" path="res://addons/godot-prototype-texture/PNG/grid_1024x1024/grid_cyan_1024x1024.png" id="3_ioo17"]
+[ext_resource type="Texture2D" uid="uid://u5fpd2u2t7c0" path="res://il_fullxfull.2998852689_f1ti.jpg" id="4_036b0"]
+[ext_resource type="Script" uid="uid://7kp7wcaguola" path="res://cycle.gd" id="4_dwbse"]
+[ext_resource type="Texture2D" uid="uid://dihevjlokketb" path="res://sign.png" id="6_dwbse"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_gv5m4"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_f3sb7"]
+sky_material = SubResource("ProceduralSkyMaterial_gv5m4")
+
+[sub_resource type="Environment" id="Environment_fj7yv"]
+background_mode = 2
+sky = SubResource("Sky_f3sb7")
+glow_enabled = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gbfbk"]
+albedo_texture = ExtResource("1_pkg7o")
+uv1_scale = Vector3(34.185, 19.96, 19.545)
+uv1_triplanar = true
+
+[sub_resource type="BoxMesh" id="BoxMesh_g4v7s"]
+material = SubResource("StandardMaterial3D_gbfbk")
+size = Vector3(1, 1, 2.382843)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_f3sb7"]
+data = PackedVector3Array(-0.5, 0.5, 0.5, 0.5, 0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5, -0.5, -0.5, 0.5, -0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, -0.5, -0.5, -0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, -0.5, 0.5, 0.5, 0.5, -0.5, 0.5, -0.5, -0.5, 0.5, -0.5, 0.5, -0.5, 0.5, -0.5, -0.5, 0.5, 0.5, -0.5, -0.5, -0.5, -0.5, 0.5, 0.5, -0.5, -0.5, 0.5, -0.5, -0.5, -0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0.5, 0.5, 0.5, -0.5, -0.5, 0.5, 0.5, -0.5, 0.5, -0.5, 0.5, 0.5, -0.5, -0.5, -0.5, 0.5, 0.5, -0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, 0.5, 0.5, -0.5, -0.5, -0.5, -0.5, -0.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ic0uy"]
+albedo_texture = ExtResource("3_ioo17")
+uv1_scale = Vector3(45.05, 11.445, 11.205)
+
+[sub_resource type="BoxMesh" id="BoxMesh_yf5fn"]
+material = SubResource("StandardMaterial3D_ic0uy")
+size = Vector3(8.95813, 2.7807007, 6.658203)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_tlwt5"]
+data = PackedVector3Array(-14.476, 1.5035, 3.4171, 14.476, 1.5035, 3.4171, -14.476, -1.5035, 3.4171, 14.476, 1.5035, 3.4171, 14.476, -1.5035, 3.4171, -14.476, -1.5035, 3.4171, 14.476, 1.5035, -3.4171, -14.476, 1.5035, -3.4171, 14.476, -1.5035, -3.4171, -14.476, 1.5035, -3.4171, -14.476, -1.5035, -3.4171, 14.476, -1.5035, -3.4171, 14.476, 1.5035, 3.4171, 14.476, 1.5035, -3.4171, 14.476, -1.5035, 3.4171, 14.476, 1.5035, -3.4171, 14.476, -1.5035, -3.4171, 14.476, -1.5035, 3.4171, -14.476, 1.5035, -3.4171, -14.476, 1.5035, 3.4171, -14.476, -1.5035, -3.4171, -14.476, 1.5035, 3.4171, -14.476, -1.5035, 3.4171, -14.476, -1.5035, -3.4171, 14.476, 1.5035, 3.4171, -14.476, 1.5035, 3.4171, 14.476, 1.5035, -3.4171, -14.476, 1.5035, 3.4171, -14.476, 1.5035, -3.4171, 14.476, 1.5035, -3.4171, -14.476, -1.5035, 3.4171, 14.476, -1.5035, 3.4171, -14.476, -1.5035, -3.4171, 14.476, -1.5035, 3.4171, 14.476, -1.5035, -3.4171, -14.476, -1.5035, -3.4171)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_k3n1d"]
+albedo_texture = ExtResource("3_ioo17")
+uv1_scale = Vector3(46.484, 14.82, 14.751)
+
+[sub_resource type="BoxMesh" id="BoxMesh_57qmd"]
+material = SubResource("StandardMaterial3D_k3n1d")
+size = Vector3(28.952087, 3.00708, 6.8341064)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_fj7yv"]
+data = PackedVector3Array(-4.4790998, 1.3903999, 3.3291, 4.4790998, 1.3903999, 3.3291, -4.4790998, -1.3903999, 3.3291, 4.4790998, 1.3903999, 3.3291, 4.4790998, -1.3903999, 3.3291, -4.4790998, -1.3903999, 3.3291, 4.4790998, 1.3903999, -3.3291, -4.4790998, 1.3903999, -3.3291, 4.4790998, -1.3903999, -3.3291, -4.4790998, 1.3903999, -3.3291, -4.4790998, -1.3903999, -3.3291, 4.4790998, -1.3903999, -3.3291, 4.4790998, 1.3903999, 3.3291, 4.4790998, 1.3903999, -3.3291, 4.4790998, -1.3903999, 3.3291, 4.4790998, 1.3903999, -3.3291, 4.4790998, -1.3903999, -3.3291, 4.4790998, -1.3903999, 3.3291, -4.4790998, 1.3903999, -3.3291, -4.4790998, 1.3903999, 3.3291, -4.4790998, -1.3903999, -3.3291, -4.4790998, 1.3903999, 3.3291, -4.4790998, -1.3903999, 3.3291, -4.4790998, -1.3903999, -3.3291, 4.4790998, 1.3903999, 3.3291, -4.4790998, 1.3903999, 3.3291, 4.4790998, 1.3903999, -3.3291, -4.4790998, 1.3903999, 3.3291, -4.4790998, 1.3903999, -3.3291, 4.4790998, 1.3903999, -3.3291, -4.4790998, -1.3903999, 3.3291, 4.4790998, -1.3903999, 3.3291, -4.4790998, -1.3903999, -3.3291, 4.4790998, -1.3903999, 3.3291, 4.4790998, -1.3903999, -3.3291, -4.4790998, -1.3903999, -3.3291)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ioo17"]
+albedo_texture = ExtResource("1_pkg7o")
+uv1_scale = Vector3(2.246, 1.1, 1.232)
+uv1_triplanar = true
+
+[sub_resource type="BoxMesh" id="BoxMesh_d0u6y"]
+material = SubResource("StandardMaterial3D_ioo17")
+size = Vector3(45.71936, 17.376099, 21.19373)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_aqk2v"]
+data = PackedVector3Array(-22.8597, 8.688, 10.5969, 22.8597, 8.688, 10.5969, -22.8597, -8.688, 10.5969, 22.8597, 8.688, 10.5969, 22.8597, -8.688, 10.5969, -22.8597, -8.688, 10.5969, 22.8597, 8.688, -10.5969, -22.8597, 8.688, -10.5969, 22.8597, -8.688, -10.5969, -22.8597, 8.688, -10.5969, -22.8597, -8.688, -10.5969, 22.8597, -8.688, -10.5969, 22.8597, 8.688, 10.5969, 22.8597, 8.688, -10.5969, 22.8597, -8.688, 10.5969, 22.8597, 8.688, -10.5969, 22.8597, -8.688, -10.5969, 22.8597, -8.688, 10.5969, -22.8597, 8.688, -10.5969, -22.8597, 8.688, 10.5969, -22.8597, -8.688, -10.5969, -22.8597, 8.688, 10.5969, -22.8597, -8.688, 10.5969, -22.8597, -8.688, -10.5969, 22.8597, 8.688, 10.5969, -22.8597, 8.688, 10.5969, 22.8597, 8.688, -10.5969, -22.8597, 8.688, 10.5969, -22.8597, 8.688, -10.5969, 22.8597, 8.688, -10.5969, -22.8597, -8.688, 10.5969, 22.8597, -8.688, 10.5969, -22.8597, -8.688, -10.5969, 22.8597, -8.688, 10.5969, 22.8597, -8.688, -10.5969, -22.8597, -8.688, -10.5969)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dwbse"]
+atlas = ExtResource("3_aqk2v")
+region = Rect2(0, 0, 614, 574)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pkg7o"]
+atlas = ExtResource("3_aqk2v")
+region = Rect2(614, 0, 614, 574)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gbfbk"]
+atlas = ExtResource("3_aqk2v")
+region = Rect2(1228, 0, 614, 574)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ioo17"]
+atlas = ExtResource("3_aqk2v")
+region = Rect2(1842, 0, 614, 574)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wse8f"]
+atlas = ExtResource("3_aqk2v")
+region = Rect2(0, 574, 614, 574)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ic0uy"]
+atlas = ExtResource("3_aqk2v")
+region = Rect2(614, 574, 614, 574)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k3n1d"]
+atlas = ExtResource("3_aqk2v")
+region = Rect2(1228, 574, 614, 574)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2o6r5"]
+atlas = ExtResource("3_aqk2v")
+region = Rect2(1842, 574, 614, 574)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_70uel"]
+atlas = ExtResource("3_aqk2v")
+region = Rect2(0, 1148, 614, 574)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hiqwa"]
+atlas = ExtResource("3_aqk2v")
+region = Rect2(614, 1148, 614, 574)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yf5fn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dwbse")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pkg7o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gbfbk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ioo17")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wse8f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ic0uy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k3n1d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2o6r5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_70uel")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hiqwa")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 11.0
+}]
+
+[node name="Node3D" type="Node3D" unique_id=1237992661]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=313614284]
+environment = SubResource("Environment_fj7yv")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=557474276]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=2120314473]
+transform = Transform3D(75.667366, 0, 0, 0, 0.30946082, 0, 0, 0, 41.164413, 0.05840683, -0.07936859, -3.99934)
+lod_bias = 0.001
+mesh = SubResource("BoxMesh_g4v7s")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="MeshInstance3D" unique_id=1224749552]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3D/StaticBody3D" unique_id=106566510]
+transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 2.3760285, 0, 0, 0)
+shape = SubResource("ConcavePolygonShape3D_f3sb7")
+
+[node name="CharacterBody3D" parent="." unique_id=967128854 instance=ExtResource("1_f3sb7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.2884805, 0)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=945043789]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.979065, 0.89035034, 13.847081)
+mesh = SubResource("BoxMesh_yf5fn")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="MeshInstance3D2" unique_id=686932514]
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="MeshInstance3D2/StaticBody3D" unique_id=575048126]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.468903, 0.7550354, 6.738227)
+shape = SubResource("ConcavePolygonShape3D_tlwt5")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="." unique_id=634157429]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.4898376, 1.6453857, 20.585308)
+mesh = SubResource("BoxMesh_57qmd")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="MeshInstance3D3" unique_id=1661179065]
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="MeshInstance3D3/StaticBody3D" unique_id=1227547438]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.468903, -0.7550354, -6.738227)
+shape = SubResource("ConcavePolygonShape3D_fj7yv")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="." unique_id=1303645271]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.838562, 8.188049, 34.54292)
+mesh = SubResource("BoxMesh_d0u6y")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="MeshInstance3D4" unique_id=1411986290]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3D4/StaticBody3D" unique_id=1291519528]
+shape = SubResource("ConcavePolygonShape3D_aqk2v")
+
+[node name="Bar" type="Sprite2D" parent="." unique_id=1240875752]
+position = Vector2(942.25, 551.875)
+scale = Vector2(0.39970648, 0.42764702)
+texture = ExtResource("2_fj7yv")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=470156697]
+position = Vector2(817.00006, 533)
+scale = Vector2(0.21905538, 0.21994776)
+sprite_frames = SubResource("SpriteFrames_yf5fn")
+frame_progress = 0.78164077
+script = ExtResource("4_dwbse")
+
+[node name="IlFullxfull_2998852689F1Ti" type="Sprite2D" parent="." unique_id=601851752]
+z_index = -2
+position = Vector2(807, 533.1874)
+rotation = -0.116937056
+scale = Vector2(0.10325002, 0.10437502)
+texture = ExtResource("4_036b0")
+
+[node name="Sign" type="Sprite2D" parent="." unique_id=2059407227]
+position = Vector2(104, 50)
+scale = Vector2(0.35593218, 0.33815032)
+texture = ExtResource("6_dwbse")

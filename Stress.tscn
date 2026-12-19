@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://occ3no3a1ltp"]
+
+[ext_resource type="Script" uid="uid://bv671meb8s1iu" path="res://stress.gd" id="1_nyvqw"]
+[ext_resource type="PackedScene" uid="uid://bcdkucc8170pr" path="res://addons/godot-prototype-texture/PNG/grid_1024x1024/stressrigged.glb" id="2_futbr"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yf5fn"]
+size = Vector3(1, 1, 0.9764404)
+
+[node name="CharacterBody3D" type="CharacterBody3D" unique_id=967128854]
+script = ExtResource("1_nyvqw")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1043513501]
+transform = Transform3D(1, 0, 0, 0, 1.9105846, 0, 0, 0, 1, 0, 0, -0.011779785)
+shape = SubResource("BoxShape3D_yf5fn")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1459048480]
+
+[node name="stressrigged" parent="MeshInstance3D" unique_id=208984739 instance=ExtResource("2_futbr")]
+transform = Transform3D(-0.0017724747, 0, 0.31499425, 0, 0.292, 0, -0.29299465, 0, -0.0019055615, 0.006201148, -0.94439554, -0.026783764)
+
+[node name="Pivot" type="Node3D" parent="." unique_id=755961322]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.413, 0)
+
+[node name="SpringArm3D" type="SpringArm3D" parent="Pivot" unique_id=1555680337]
+spring_length = 3.0
+
+[node name="Camera3D" type="Camera3D" parent="Pivot/SpringArm3D" unique_id=1481418866]
+transform = Transform3D(1, 0, 0, 0, 0.90452886, 0.42641243, 0, -0.42641243, 0.90452886, 0, 1.1691133, 4.397505)
+fov = 128.4
