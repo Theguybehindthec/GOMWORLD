@@ -1,0 +1,9 @@
+AnimatedSprite2D
+Sprite2D
+StaticBody3D
+MeshInstance3D
+Camera3D
+SpringArm3D
+Node3D
+CollisionShape3D
+CharacterBody3D
